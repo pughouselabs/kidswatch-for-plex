@@ -133,7 +133,7 @@
         <li><strong>Docker</strong> with Docker Compose v2, on a machine that can reach your Plex server.</li>
         <li><strong>A web address with HTTPS</strong> so parents can reach the site, for example through a reverse proxy like Caddy.</li>
         <li><strong>A private way to get sign-in codes on your phone.</strong> Your admin sign-in asks for a six-digit code. Home Assistant works well, or any private notification service that accepts a simple web request.</li>
-        <li><strong>A free, regular Plex account for each child,</strong> made by their parent. A managed Plex Home profile on its own will not work.</li>
+        <li><strong>Check profile compatibility before inviting families.</strong> Let parents know before sending an invite: KidsWatch for Plex can’t connect Plex Home Managed Accounts. If a family uses a managed profile, skip KidsWatch setup for that profile. Don’t ask parents to create a separate Plex account for a child to complete setup.</li>
       </ul>
       <p>Optional extras: Tautulli for watch history, and a request site such as Overseerr. Both are off by default.</p>
     </section>
@@ -279,7 +279,7 @@ docker compose down</code></pre>
         </details>
         <details>
           <summary>Can I use Plex Home managed profiles for the kids?</summary>
-          <p>Not on their own. Each child needs a free, regular Plex account with an email address the parent controls. A parent can still invite that account into their own Plex Home so it shows up as a profile on the family TV.</p>
+          <p>No. KidsWatch for Plex doesn’t currently support Plex Home Managed Accounts. Don’t create a separate Plex account for a child to work around this limitation.</p>
         </details>
         <details>
           <summary>Does it send any data to you?</summary>
@@ -287,7 +287,7 @@ docker compose down</code></pre>
         </details>
         <details>
           <summary>Can kids get around it?</summary>
-          <p>Downloads are off and the free online movies and Live TV from Plex are switched off, so most easy ways around it are closed. The main gap is a parent&#x27;s account: if a child watches on it, they see what the parent sees. Parents should keep their child&#x27;s Plex password to themselves.</p>
+          <p>Downloads are off and the free online movies and Live TV from Plex are switched off, so most easy ways around it are closed. The main gap is a parent&#x27;s account: if a child watches on it, they see what the parent sees.</p>
         </details>
         <details>
           <summary>What happens if KidsWatch is down?</summary>
