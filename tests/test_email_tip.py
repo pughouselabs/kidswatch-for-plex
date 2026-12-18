@@ -120,13 +120,11 @@ def test_tip_is_only_in_account_creation_step_and_does_not_submit_email(status, 
         assert "Example email address" not in html
 
 
-def test_public_parent_tip_is_inside_what_you_need():
+def test_public_parent_account_guidance_is_inside_what_you_need():
     html = (Path(__file__).resolve().parents[1] / "site/plex/parents.html").read_text()
     needs = html.split('id="need"', 1)[1].split("</section>", 1)[0]
-    assert "Use your own email with a tag." in needs
-    assert "Add <code>+&lt;kidname&gt;plex</code> right before the @ in your own email address." in needs
-    assert "For example, <code>jane@gmail.com</code> becomes <code>jane+emmaplex@gmail.com</code>." in needs
-    assert "yourname" not in needs
-    assert "jane+emmaplex@gmail.com" in needs
-    assert "If your email provider does not support this, use any address you check." in needs
+    assert 'href="https://support.plex.tv/articles/203948776-managed-users/"' in needs
+    assert "instead of creating a separate Plex account for KidsWatch" in needs
+    assert "Use your own email with a tag." not in html
+    assert "jane+emmaplex@gmail.com" not in html
     assert not strict_ok(html)
