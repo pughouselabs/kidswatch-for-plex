@@ -58,18 +58,16 @@ Desktop views are 1280 pixels wide; the Schedule view is 390 pixels wide.
 
 ![Owner approval inbox with Casey waiting for review](docs/screenshots/owner-approvals.png)
 
-**Connect a child:** use the email tip when creating their Plex account.
-
-![Child connection step with an example plus-address email tip](docs/screenshots/child-connect.png)
-
 </details>
 
 ## How it works
 
-Parents sign in with their own Plex accounts. The server owner's account is the
-admin. Only users who already share the server can request parent access; the
-admin enables them. Each child needs a **free regular Plex account**, with an
-email the parent controls. A managed Plex Home profile alone does not work.
+Parents sign in with their own Plex accounts. The Plex server owner administers
+KidsWatch and approves parent access for people who already have access to the
+server. KidsWatch does not currently support Plex Home Managed Accounts. For
+minors, follow [Plex’s account guidance](https://www.plex.tv/about/privacy-legal/plex-terms-of-service/)
+and see [Plex Home Managed Accounts](https://support.plex.tv/articles/203948776-managed-users/)
+for Plex’s built-in option.
 
 A parent adds a child and connects the child's account through a one-time sign-in
 link. With trusted parents enabled, verified connections activate immediately and
@@ -116,9 +114,7 @@ then requests site access. The link does not grant access or sign in a TV.
 Review the request in **Admin > Parent access requests** or open the authenticated
 review page from its phone notification. Approval upgrades the parent's waiting
 page without another sign-in. Links work once and can be revoked; a declined
-request cannot be reopened by creating another invitation. The plus-address tip
-on the regular child-account step uses the child's name and is only a suggestion
-for an email address the parent controls.
+request cannot be reopened by creating another invitation.
 
 ## Requirements
 
@@ -132,8 +128,8 @@ for an email address the parent controls.
 - **Plex Pass on the server admin's account**, required for custom label/rating
   restrictions and for ending playback sessions. The app relies on both. See
   Plex's [restriction documentation](https://support.plex.tv/articles/204232573-restricting-the-shares/).
-- A regular Plex account for each parent and child. Children do not need their
-  own Plex Pass for this app's controls; Plex's separate remote-playback policies
+- A regular Plex account for each participating parent. KidsWatch does not
+  support Plex Home Managed Accounts. Plex’s separate remote-playback policies
   may impose additional requirements on the client or account.
 - Read-only access to Plex's existing `Preferences.xml`, readable by container
   UID 1000. Do not put its contents in this repository or environment variables.
